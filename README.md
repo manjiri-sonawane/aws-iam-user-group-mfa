@@ -74,4 +74,4 @@ The following shows how IAM user and group permissions are organized.
 
 ---
 
-*Built as part of my AWS and DevOps learning journey at [ClouderWay Academy](https://clouderway.com).* 
+*Built as part of my AWS and DevOps learning journey at ClouderWay Academy*
